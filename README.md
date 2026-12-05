@@ -40,7 +40,7 @@ pnpx skills add https://github.com/NolanJX/agent-skills --skill conventional-com
 
 ### grill-me
 
-A self-contained version of [Matt Pocock's `grill-me`](https://github.com/mattpocock/skills).
+A relentless interview to sharpen a plan or design. A self-contained version of [Matt Pocock's `grill-me`](https://github.com/mattpocock/skills).
 
 ```bash
 npx skills add https://github.com/NolanJX/agent-skills --skill grill-me
@@ -49,7 +49,7 @@ pnpx skills add https://github.com/NolanJX/agent-skills --skill grill-me  # if u
 
 ### grill-with-docs
 
-A self-contained version of [Matt Pocock's `grill-with-docs`](https://github.com/mattpocock/skills).
+A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go. A self-contained version of [Matt Pocock's `grill-with-docs`](https://github.com/mattpocock/skills).
 
 ```bash
 npx skills add https://github.com/NolanJX/agent-skills --skill grill-with-docs
