@@ -31,7 +31,7 @@ pnpx skills add https://github.com/NolanJX/agent-skills --skill brainstorming  #
 
 ### conventional-commits-draft
 
-Draft a Conventional Commits message from the staged diff. Adapted from [awesome-copilot's `git-commit`](https://github.com/github/awesome-copilot/blob/main/skills/git-commit/SKILL.md).
+Draft a Conventional Commits message from the staged diff. Adapted from [awesome-copilot's `git-commit`](https://github.com/github/awesome-copilot/blob/e24be77e/skills/git-commit/SKILL.md) at `e24be77e`.
 
 ```bash
 npx skills add https://github.com/NolanJX/agent-skills --skill conventional-commits-draft
