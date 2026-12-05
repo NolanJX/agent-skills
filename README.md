@@ -56,6 +56,15 @@ npx skills add https://github.com/NolanJX/agent-skills --skill grill-with-docs
 pnpx skills add https://github.com/NolanJX/agent-skills --skill grill-with-docs  # if using pnpm
 ```
 
+### in-your-own-words
+
+In your own words, restate what the user said: their goal and problem, thoughts they're still sorting out, or both. Adapted from [pstack's `in-your-own-words`](https://github.com/cursor/plugins/blob/a0ddd1a/pstack/skills/in-your-own-words/SKILL.md).
+
+```bash
+npx skills add https://github.com/NolanJX/agent-skills --skill in-your-own-words
+pnpx skills add https://github.com/NolanJX/agent-skills --skill in-your-own-words  # if using pnpm
+```
+
 ### retro
 
 Conduct a retrospective on a coding session. A self-contained version of [Matt Pocock's `retro`](https://github.com/mattpocock/skills).
