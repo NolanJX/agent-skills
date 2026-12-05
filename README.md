@@ -58,7 +58,7 @@ pnpx skills add https://github.com/NolanJX/agent-skills --skill grill-with-docs 
 
 ### in-your-own-words
 
-In your own words, restate what the user said: their goal and problem, thoughts they're still sorting out, or both. Adapted from [pstack's `in-your-own-words`](https://github.com/cursor/plugins/blob/a0ddd1a/pstack/skills/in-your-own-words/SKILL.md).
+In your own words, restate what the user said: their goal and problem, thoughts they're still sorting out, or both. Adapted from [pstack's `in-your-own-words`](https://github.com/cursor/plugins/blob/dbf49813/pstack/skills/in-your-own-words/SKILL.md) at `dbf49813`.
 
 ```bash
 npx skills add https://github.com/NolanJX/agent-skills --skill in-your-own-words
