@@ -76,12 +76,16 @@ pnpx skills add https://github.com/NolanJX/agent-skills --skill retro  # if usin
 
 ## Upstream snapshots
 
-This repo also archives worthwhile upstream skills as verbatim snapshots, each pinned at a commit chosen for stability. Two factors go into the choice — both rules of thumb rather than fixed thresholds, and both weighed per upstream repo:
+This repo also archives upstream skills as verbatim snapshots, in two roles.
+
+**Stability snapshots** are for installation — worthwhile skills pinned at a commit chosen for stability. Two factors go into the choice — both rules of thumb rather than fixed thresholds, and both weighed per upstream repo:
 
 - The skill has gone a good while — three weeks or more — without substantive changes to its own content.
 - The skill has sat unchanged through a good run of upstream commits — a few dozen.
 
 Changes that don't touch a skill's content, such as an `agents/openai.yaml` tweak, don't count.
+
+**Adaptation references** are for provenance — the upstream originals behind adapted skills in `skills/`, pinned at the commit that last touched them. Stability plays no part: the archive preserves the exact text the adaptation was based on. They aren't installable — the adapted version in `skills/` is.
 
 Some upstream skills are thin wrappers that delegate to other skills — those already have self-contained versions above. The rest aren't copied into `skills/` — there's nothing to inline — so you install them straight from their snapshot:
 
