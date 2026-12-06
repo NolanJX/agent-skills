@@ -87,6 +87,8 @@ Changes that don't touch a skill's content, such as an `agents/openai.yaml` twea
 
 **Adaptation references** are for provenance — the upstream originals behind adapted skills in `skills/`, pinned at the commit that last touched them. Stability plays no part: the archive preserves the exact text the adaptation was based on. They aren't installable — the adapted version in `skills/` is.
 
+Nothing under `upstream/` is ever deleted or rewritten, so the same skill can appear under more than one `<hash>/` — a shared dependency re-included in another skill's batch, or an earlier archive kept alongside its successor.
+
 Some upstream skills are thin wrappers that delegate to other skills — those already have self-contained versions above. The rest aren't copied into `skills/` — there's nothing to inline — so you install them straight from their snapshot:
 
 ```bash
