@@ -29,6 +29,15 @@ npx skills add https://github.com/NolanJX/agent-skills --skill brainstorming
 pnpx skills add https://github.com/NolanJX/agent-skills --skill brainstorming  # if using pnpm
 ```
 
+### bug-fix-strategies
+
+Identify a bug's root cause and the class of bugs that share it, then propose three fixes: a redesign, a sweep, and a patch.
+
+```bash
+npx skills add https://github.com/NolanJX/agent-skills --skill bug-fix-strategies
+pnpx skills add https://github.com/NolanJX/agent-skills --skill bug-fix-strategies  # if using pnpm
+```
+
 ### conventional-commits-draft
 
 Draft a Conventional Commits message from the staged diff. Adapted from [awesome-copilot's `git-commit`](https://github.com/github/awesome-copilot/blob/e24be77e/skills/git-commit/SKILL.md) at `e24be77e`.
