@@ -67,7 +67,7 @@ pnpx skills add https://github.com/NolanJX/agent-skills --skill in-your-own-word
 
 ### retro
 
-Conduct a retrospective on a coding session. A self-contained version of [Matt Pocock's `retro`](https://github.com/mattpocock/skills).
+Conduct a retrospective on a coding session. A self-contained version of [Matt Pocock's `retro`](https://github.com/mattpocock/skills/blob/a7d038f/skills/engineering/retro/SKILL.md) at `a7d038f`.
 
 ```bash
 npx skills add https://github.com/NolanJX/agent-skills --skill retro
