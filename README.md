@@ -9,6 +9,15 @@ Artisanal as in handcrafted, not as in Luddite. The point of this repo is to let
 - **User-invoked.** `disable-model-invocation: true` — it runs when you ask, never when the model decides.
 - **Model-invoked, reference-only.** It informs, never acts.
 
+## Installation
+
+Install all recommended skills — everything in `skills/` plus the upstream snapshots listed under `Upstream snapshots`:
+
+```bash
+npx skills add https://github.com/NolanJX/agent-skills/tree/main/recommendations/all
+pnpx skills add https://github.com/NolanJX/agent-skills/tree/main/recommendations/all  # if using pnpm
+```
+
 ## Skills
 
 All skills are user-invoked (never invoked by the model), so global installation via the [Skills CLI](https://github.com/vercel-labs/skills) is recommended:
