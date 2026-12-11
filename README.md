@@ -18,6 +18,13 @@ npx skills add https://github.com/NolanJX/agent-skills/tree/main/recommendations
 pnpx skills add https://github.com/NolanJX/agent-skills/tree/main/recommendations/all  # if using pnpm
 ```
 
+Same, minus the model-invoked ones:
+
+```bash
+npx skills add https://github.com/NolanJX/agent-skills/tree/main/recommendations/user-invoked
+pnpx skills add https://github.com/NolanJX/agent-skills/tree/main/recommendations/user-invoked  # if using pnpm
+```
+
 ## Skills
 
 All skills are user-invoked (never invoked by the model), so global installation via the [Skills CLI](https://github.com/vercel-labs/skills) is recommended:
