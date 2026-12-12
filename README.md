@@ -11,18 +11,28 @@ Artisanal as in handcrafted, not as in Luddite. The point of this repo is to let
 
 ## Installation
 
-Install all recommended skills — everything in `skills/` plus the upstream snapshots listed under `Upstream snapshots`:
+To install from `skills/`:
 
 ```bash
-npx skills add https://github.com/NolanJX/agent-skills/tree/main/recommendations/all
-pnpx skills add https://github.com/NolanJX/agent-skills/tree/main/recommendations/all  # if using pnpm
+# Pick interactively
+npx skills add NolanJX/agent-skills
+pnpx skills add NolanJX/agent-skills  # if using pnpm
+
+# Install all
+npx skills add NolanJX/agent-skills --skill '*'
+pnpx skills add NolanJX/agent-skills --skill '*'  # if using pnpm
 ```
 
-Same, minus the model-invoked ones:
+To install from the recommended upstream snapshots:
 
 ```bash
-npx skills add https://github.com/NolanJX/agent-skills/tree/main/recommendations/user-invoked
-pnpx skills add https://github.com/NolanJX/agent-skills/tree/main/recommendations/user-invoked  # if using pnpm
+# Pick interactively
+npx skills add https://github.com/NolanJX/agent-skills/tree/main/recommendations/upstream-snapshots
+pnpx skills add https://github.com/NolanJX/agent-skills/tree/main/recommendations/upstream-snapshots  # if using pnpm
+
+# Install all
+npx skills add https://github.com/NolanJX/agent-skills/tree/main/recommendations/upstream-snapshots --skill '*'
+pnpx skills add https://github.com/NolanJX/agent-skills/tree/main/recommendations/upstream-snapshots --skill '*'  # if using pnpm
 ```
 
 ## Skills
