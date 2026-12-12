@@ -44,8 +44,8 @@ pnpx skills add https://github.com/NolanJX/agent-skills/tree/main/recommendation
 Help turn ideas into fully formed designs and specs through natural collaborative dialogue. Adapted from [obra/superpowers' `brainstorming`](https://github.com/obra/superpowers/blob/05d90ac/skills/brainstorming/SKILL.md) at `05d90ac` (pre-router era) — visual companion and `writing-plans` handoff removed. User-invoked.
 
 ```bash
-npx skills add https://github.com/NolanJX/agent-skills --skill brainstorming
-pnpx skills add https://github.com/NolanJX/agent-skills --skill brainstorming  # if using pnpm
+npx skills add NolanJX/agent-skills --skill brainstorming
+pnpx skills add NolanJX/agent-skills --skill brainstorming  # if using pnpm
 ```
 
 ### bug-fix-strategies
@@ -53,8 +53,8 @@ pnpx skills add https://github.com/NolanJX/agent-skills --skill brainstorming  #
 Identify a bug's root cause and the class of bugs that share it, then propose three fixes: a redesign, a sweep, and a patch. User-invoked.
 
 ```bash
-npx skills add https://github.com/NolanJX/agent-skills --skill bug-fix-strategies
-pnpx skills add https://github.com/NolanJX/agent-skills --skill bug-fix-strategies  # if using pnpm
+npx skills add NolanJX/agent-skills --skill bug-fix-strategies
+pnpx skills add NolanJX/agent-skills --skill bug-fix-strategies  # if using pnpm
 ```
 
 ### conventional-commits-draft
@@ -62,8 +62,8 @@ pnpx skills add https://github.com/NolanJX/agent-skills --skill bug-fix-strategi
 Draft a Conventional Commits message from the staged diff. Adapted from [awesome-copilot's `git-commit`](https://github.com/github/awesome-copilot/blob/e24be77e/skills/git-commit/SKILL.md) at `e24be77e`. User-invoked.
 
 ```bash
-npx skills add https://github.com/NolanJX/agent-skills --skill conventional-commits-draft
-pnpx skills add https://github.com/NolanJX/agent-skills --skill conventional-commits-draft  # if using pnpm
+npx skills add NolanJX/agent-skills --skill conventional-commits-draft
+pnpx skills add NolanJX/agent-skills --skill conventional-commits-draft  # if using pnpm
 ```
 
 ### grill-me
@@ -71,8 +71,8 @@ pnpx skills add https://github.com/NolanJX/agent-skills --skill conventional-com
 A relentless interview to sharpen a plan or design. A self-contained version of [Matt Pocock's `grill-me`](https://github.com/mattpocock/skills/blob/697d4ce/skills/productivity/grill-me/SKILL.md) at `697d4ce`. User-invoked.
 
 ```bash
-npx skills add https://github.com/NolanJX/agent-skills --skill grill-me
-pnpx skills add https://github.com/NolanJX/agent-skills --skill grill-me  # if using pnpm
+npx skills add NolanJX/agent-skills --skill grill-me
+pnpx skills add NolanJX/agent-skills --skill grill-me  # if using pnpm
 ```
 
 ### grill-with-docs
@@ -80,8 +80,8 @@ pnpx skills add https://github.com/NolanJX/agent-skills --skill grill-me  # if u
 A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go. A self-contained version of [Matt Pocock's `grill-with-docs`](https://github.com/mattpocock/skills/blob/697d4ce/skills/engineering/grill-with-docs/SKILL.md) at `697d4ce`. User-invoked.
 
 ```bash
-npx skills add https://github.com/NolanJX/agent-skills --skill grill-with-docs
-pnpx skills add https://github.com/NolanJX/agent-skills --skill grill-with-docs  # if using pnpm
+npx skills add NolanJX/agent-skills --skill grill-with-docs
+pnpx skills add NolanJX/agent-skills --skill grill-with-docs  # if using pnpm
 ```
 
 ### in-your-own-words
@@ -89,8 +89,8 @@ pnpx skills add https://github.com/NolanJX/agent-skills --skill grill-with-docs 
 In your own words, restate what the user said: their goal and problem, thoughts they're still sorting out, or both. Adapted from [pstack's `in-your-own-words`](https://github.com/cursor/plugins/blob/dbf49813/pstack/skills/in-your-own-words/SKILL.md) at `dbf49813`. User-invoked.
 
 ```bash
-npx skills add https://github.com/NolanJX/agent-skills --skill in-your-own-words
-pnpx skills add https://github.com/NolanJX/agent-skills --skill in-your-own-words  # if using pnpm
+npx skills add NolanJX/agent-skills --skill in-your-own-words
+pnpx skills add NolanJX/agent-skills --skill in-your-own-words  # if using pnpm
 ```
 
 ### retro
@@ -98,8 +98,8 @@ pnpx skills add https://github.com/NolanJX/agent-skills --skill in-your-own-word
 Conduct a retrospective on a coding session. A self-contained version of [Matt Pocock's `retro`](https://github.com/mattpocock/skills/blob/a7d038f/skills/engineering/retro/SKILL.md) at `a7d038f`. User-invoked.
 
 ```bash
-npx skills add https://github.com/NolanJX/agent-skills --skill retro
-pnpx skills add https://github.com/NolanJX/agent-skills --skill retro  # if using pnpm
+npx skills add NolanJX/agent-skills --skill retro
+pnpx skills add NolanJX/agent-skills --skill retro  # if using pnpm
 ```
 
 ## Upstream snapshots
