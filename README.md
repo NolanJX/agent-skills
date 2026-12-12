@@ -11,6 +11,8 @@ Artisanal as in handcrafted, not as in Luddite. The point of this repo is to let
 
 ## Installation
 
+Global installation is recommended.
+
 To install from `skills/`:
 
 ```bash
