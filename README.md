@@ -126,6 +126,8 @@ pnpx skills add https://github.com/NolanJX/agent-skills/tree/main/upstream/<sour
 
 Among the upstream skills that don't delegate, the ones recommended below are pinned at their latest archived snapshots (an omission says nothing about a skill's worth — it just means agents today probably no longer need it).
 
+The `<snapshot-hash>` in each path pins the version: `upstream/` is never rewritten, so an old path keeps installing the exact version it names. The copy under `recommendations/` follows the current recommendation instead.
+
 ### handoff
 
 Compact the current conversation into a handoff document for another agent to pick up. From [Matt Pocock's skills](https://github.com/mattpocock/skills). User-invoked.
