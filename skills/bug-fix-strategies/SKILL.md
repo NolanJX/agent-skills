@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 1. **Find the bug class.** Start from the bug's immediate cause and use first-principles reasoning to trace it back to the root cause that defines the bug class. For example, when a single quote breaks a SQL query, framing the bug class as "special characters aren't escaped" leads only to better escaping, while framing it as "data and code share one string" leads to a design that keeps the two apart.
 
-   **Done when**: You've defined the bug class by its root cause and pinpointed the part of the current design where that cause lives, whether in code, architecture, infrastructure, or tooling.
+   **Done when**: You've defined the bug class by its root cause and pinpointed the part of the current design where the root cause lives, whether in code, architecture, infrastructure, or tooling.
 
 2. **Draft the three fixes.** For each tier, describe a concrete fix and its scope of change:
    - **Redesign**: Change the part of the current design where the root cause lives, eliminating the root cause.
