@@ -72,7 +72,7 @@ git log --format="%s" -20 -- path/to/staged/file
 ```
 
 - **Language**: write the description in the same language as recent commits.
-- **Type**: reuse the wording and abbreviations already used in the repo.
+- **Type**: reuse the wording and abbreviations already used in the repo; no matching type in recent commits → fall back to the type rules above.
 - **Scope**: single staged file → prefer same-path scopes, global as fallback; multiple staged files → global only.
 
 ### 3. Generate Commit Message
