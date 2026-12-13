@@ -35,7 +35,7 @@ Draft a standardized, semantic git commit message using the Conventional Commits
 
 ## Config-Only Repositories
 
-When the repo's product is configuration itself (e.g. dotfiles):
+When the repo's product is configuration itself (e.g. dotfiles, agent skills):
 
 | Change                                      | Type   |
 | ------------------------------------------- | ------ |
