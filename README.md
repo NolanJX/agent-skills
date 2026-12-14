@@ -59,6 +59,15 @@ npx skills add NolanJX/agent-skills --skill bug-fix-strategies
 pnpx skills add NolanJX/agent-skills --skill bug-fix-strategies  # if using pnpm
 ```
 
+### clean-up-after-yourself
+
+Take stock of the temporary changes left behind in this session, then undo the ones the user confirms. User-invoked.
+
+```bash
+npx skills add NolanJX/agent-skills --skill clean-up-after-yourself
+pnpx skills add NolanJX/agent-skills --skill clean-up-after-yourself  # if using pnpm
+```
+
 ### conventional-commits-draft
 
 Draft a Conventional Commits message from the staged diff. Adapted from [awesome-copilot's `git-commit`](https://github.com/github/awesome-copilot/blob/e24be77e/skills/git-commit/SKILL.md) at `e24be77e`. User-invoked.
